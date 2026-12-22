@@ -140,7 +140,7 @@ Collects financial market data on a schedule, stores its history in SQL and anal
 - 📊 **Areus.Ai**: Partner, building the trading platform's web panel, Discord integration, branding and sales
 - 🚚 **CryoHarvest Solutions**: CTO, leading in-truck compliance software, servers and an 8-person team
 - 📚 **Metrodigi**: Lead eBook Developer for Pearson, Scholastic and Apple, delivering 7–10 titles a day
-- 🌐 **Alder's Web Development**: my own design and development business since 2020, with 30+ sites launched
+- 🌐 **AldersWeb Development**: my own design and development business since 2020, with 30+ sites launched
 - 🤝 **Clear Concepts Management**: Account Manager who generated 75–85% of new customer acquisition
 
 ---
