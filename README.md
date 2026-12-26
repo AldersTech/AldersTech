@@ -3,6 +3,7 @@
   San Francisco Bay Area (Sausalito / Marin County, CA) | Open to work: full-time, contract, remote, relocation
 -->
 
+<img src="logos/v2/social/github-preview-dark-1280x640.png" alt="AldersTech" />
 <h1 align="center">Austin Alders</h1>
 <h3 align="center">Front-End Developer · UI/UX Designer · Python &amp; Django Developer · Fintech &amp; Trading Software</h3>
 
